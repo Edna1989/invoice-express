@@ -1,2 +1,3 @@
-# invoice-express-edna-torrejon
-Invoice Express — Edna Torrejon
+# Invoice Express — Edna Torrejon
+
+A browser-based invoice generator with PDF download, print support, business information settings, currency options, and invoice history.
